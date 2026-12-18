@@ -234,7 +234,7 @@ Kolejność proponowana. Każdy krok ma działać sam, bez czekania na następne
 ### 8. Prawdziwa noc
 **Co:** gdy zegar gry ruszy, kalendarz robotów przejdzie na zegar gry, a noc, schronienia, ogniska i świecące oczy zaczną działać w normalnej grze, a nie tylko w trybie testowym.
 
-### 9. (Opcjonalnie) mózg Claude
+### 9. (Opcjonalnie) mózg Chatgpt
 **Co:** dodatkowa warstwa, w której model językowy dobiera słowa i decyzje. Gra wybiera czynność tylko ze stałej listy i ją sprawdza. Klucz API nigdy nie trafia do gry (potrzebny jest własny serwer). Mózg offline zostaje zawsze jako zapas, więc gra działa bez internetu.
 
 ### Zasady na całą rozbudowę
